@@ -55,8 +55,6 @@ Vidly keeps movie availability in sync with rentals and returns.
 
 ExamEdge lets students practise for JEE Main and MHT-CET, then use their results to plan revision.
 
-[![ExamEdge student dashboard with mock test filters and practice options](art/student.png)](https://examedge-tejas-prod.vercel.app/)
-
 - Separate student and administrator access with role-based permissions.
 - Run timed exams with anti-cheating safeguards and automatic grading.
 - Review performance through a Gemini-powered analytics dashboard.
@@ -75,21 +73,23 @@ I worked on the tools staff use to publish college information and manage studen
 - Improved SEO for college discovery.
 - Contributed to Meta Conversions API and payment integrations.
 
-<sub>GitHub repository and live demo links pending.</sub>
+<img src="art/AirSense.svg" width="100%" alt="04 · AirSense-AI">
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="29" height="29" alt="react"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="29" height="29" alt="nodejs"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="29" height="29" alt="express"> &nbsp; **React · Node.js · Express · Groq API · Llama 3**
+
+[Source code](https://github.com/myaccounton/AirSense-AI)
+
+AirSense-AI helps users explore what might be driving pollution in a city and what they can do about it.
+
+- Choose from ten predefined city scenarios.
+- Review the air quality index, weather and pollutant levels together.
+- Use Llama 3 through the Groq API to identify possible pollution sources and suggest practical steps.
 
 ## GitHub activity
 
 [![GitHub contributions, active days, longest streak, weekly activity, calendar and top languages](art/activity.svg)](https://github.com/myaccounton?tab=overview)
 
 <sub>Weekly contributions above the daily calendar. Streaks count consecutive active days in the displayed period. Language shares use bytes across public, non-fork repositories.</sub>
-
-## Problem solving
-
-<img src="art/leetcode.svg" width="120" alt="LeetCode">
-
-I practise data structures and algorithms by comparing approaches, checking edge cases and reasoning about time and space complexity.
-
-<sub>LeetCode profile pending. Solved counts and difficulty breakdown will follow once the handle is confirmed.</sub>
 
 ## Currently exploring
 
