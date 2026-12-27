@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="184" viewBox="0 0 960 184">
+<defs>
+<linearGradient id="ink"><stop stop-color="#54efff"/><stop offset="1" stop-color="#8362ff"/></linearGradient>
+<radialGradient id="sky" cx="82%" cy="44%" r="70%"><stop stop-color="#212955"/><stop offset="1" stop-color="#080e20"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#99bcff" opacity=".11"/></pattern>
+</defs>
+<style>text{font-family:Arial,sans-serif;fill:#f4f7ff} .mono{font-family:monospace;fill:#54efff} .float{animation:fly 7s ease-in-out infinite alternate} .pulse{animation:pulse 2s ease-in-out infinite alternate}@keyframes fly{to{transform:translateY(-14px)}}@keyframes pulse{to{opacity:.35}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="960" height="184" rx="22" fill="url(#sky)"/><rect width="960" height="184" rx="22" fill="url(#grid)"/>
+<style>@keyframes show{from{opacity:0}}</style><g font-size="25" style="animation:show .5s 0s backwards"><text x="32" y="50" class="mono">$ whoami</text><text x="305" y="50">Full Stack Developer</text></g><g font-size="25" style="animation:show .5s 0.45s backwards"><text x="32" y="101" class="mono">$ current_focus</text><text x="305" y="101">DSA · Backend Engineering · System Design</text></g><g font-size="25" style="animation:show .5s 0.9s backwards"><text x="32" y="152" class="mono">$ mindset</text><text x="305" y="152">Building. Learning. Improving.</text></g>
+</svg>

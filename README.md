@@ -1,159 +1,111 @@
-<!-- ======================= HEADER ======================= -->
-
-<h1 align="center">🚀 Tejas Chaudhari</h1>
+<img src="art/hero.svg" width="100%" alt="Hey, I'm Tejas Chaudhari. Full Stack Developer, Software Engineer, Backend Enthusiast and Problem Solver.">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=7C83FD&center=true&vCenter=true&width=750&lines=Full+Stack+Web+Developer;Computer+Engineering+Student;React+%7C+Node.js+%7C+JavaScript;Building+Scalable+Web+Applications;Always+Learning+%26+Building" />
+  <a href="https://myaccounton.github.io/Portfolio/"><img src="art/portfolio.svg" width="120" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/tejas-chaudhari-09630b349/"><img src="art/linkedin.svg" width="120" alt="LinkedIn"></a>
+  <a href="mailto:tejasgchaudhari@gmail.com"><img src="art/email.svg" width="120" alt="Email Tejas"></a>
+  <a href="https://github.com/myaccounton"><img src="art/github.svg" width="120" alt="GitHub"></a>
 </p>
+
+<p align="center"><b>Open to software engineering and full-stack opportunities</b> · <a href="https://myaccounton.github.io/Portfolio/resume.pdf">View resume</a></p>
+
+I’m pursuing a **B.Tech in Computer Engineering** at Pune Institute of Computer Technology (PICT). I build tools for students and the teams that support them. During my full-stack internship at **Udaan Scholars**, I worked on college discovery, admissions and counselling.
+
+<img src="art/terminal.svg" width="100%" alt="Full Stack Developer focused on DSA, backend engineering and system design. Building. Learning. Improving.">
+
+## Engineering toolkit
+
+**Languages** &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="29" height="29" alt="cplusplus"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="29" height="29" alt="javascript"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="29" height="29" alt="typescript"><br>
+C++ · JavaScript · TypeScript · SQL
+
+**Frontend** &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="29" height="29" alt="react"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="29" height="29" alt="html5"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="29" height="29" alt="css3"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="29" height="29" alt="tailwindcss"><br>
+React.js · HTML5 · CSS3 · Tailwind CSS
+
+**Backend** &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="29" height="29" alt="nodejs"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="29" height="29" alt="express"><br>
+Node.js · Express.js · REST APIs
+
+**Databases** &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="29" height="29" alt="mongodb"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="29" height="29" alt="mysql"><br>
+MongoDB · MySQL
+
+**Development tools** &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="29" height="29" alt="git"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="29" height="29" alt="github"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" width="29" height="29" alt="postman"><br>
+Git · GitHub · Postman
+
+<img src="art/wave.svg" width="100%" alt="">
+
+## Selected work
+
+<img src="art/Vidly.svg" width="100%" alt="01 · Vidly">
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="29" height="29" alt="mongodb"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="29" height="29" alt="express"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="29" height="29" alt="react"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="29" height="29" alt="nodejs"> &nbsp; **MERN · Movie rental management**
+
+[Live demo ↗](https://vidly-frontend-vhim.onrender.com/) · [Source code](https://github.com/myaccounton/Vidly-Project)
+
+Vidly keeps movie availability in sync with rentals and returns.
+
+- Update stock automatically when a customer checks out or returns a movie.
+- Manage movies, genres, customers and watchlists through REST APIs.
+- Restrict operations by role with JWT authentication.
+- Validate incoming requests and centralize error handling and security middleware.
+
+<img src="art/ExamEdge.svg" width="100%" alt="02 · ExamEdge">
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="29" height="29" alt="mongodb"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="29" height="29" alt="express"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="29" height="29" alt="react"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="29" height="29" alt="nodejs"> &nbsp; **MERN · Online examination platform**
+
+[Live demo ↗](https://examedge-tejas-prod.vercel.app/) · [Source code](https://github.com/myaccounton/ExamEdge-Competitive-Exam-Test-Preparation-Platform)
+
+ExamEdge lets students practise for JEE Main and MHT-CET, then use their results to plan revision.
+
+[![ExamEdge student dashboard with mock test filters and practice options](art/student.png)](https://examedge-tejas-prod.vercel.app/)
+
+- Separate student and administrator access with role-based permissions.
+- Run timed exams with anti-cheating safeguards and automatic grading.
+- Review performance through a Gemini-powered analytics dashboard.
+- Process payments through Razorpay.
+
+<img src="art/Udaan.svg" width="100%" alt="03 · Udaan Scholars">
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="29" height="29" alt="react"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="29" height="29" alt="typescript"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="29" height="29" alt="nodejs"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="29" height="29" alt="express"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="29" height="29" alt="mongodb"> &nbsp; **React · TypeScript · Node.js · Express · MongoDB**
+
+**College discovery and counselling** · Full Stack Web Developer Intern
+
+I worked on the tools staff use to publish college information and manage student enquiries.
+
+- Built CMS modules and dashboards for leads, admissions and counselling.
+- Worked on database migration pipelines.
+- Improved SEO for college discovery.
+- Contributed to Meta Conversions API and payment integrations.
+
+<sub>GitHub repository and live demo links pending.</sub>
+
+## GitHub activity
+
+[![GitHub contributions, active days, longest streak, weekly activity, calendar and top languages](art/activity.svg)](https://github.com/myaccounton?tab=overview)
+
+<sub>Weekly contributions above the daily calendar. Streaks count consecutive active days in the displayed period. Language shares use bytes across public, non-fork repositories.</sub>
+
+## Problem solving
+
+<img src="art/leetcode.svg" width="120" alt="LeetCode">
+
+I practise data structures and algorithms by comparing approaches, checking edge cases and reasoning about time and space complexity.
+
+<sub>LeetCode profile pending. Solved counts and difficulty breakdown will follow once the handle is confirmed.</sub>
+
+## Currently exploring
+
+<img src="art/path.svg" width="100%" alt="Advanced data structures and algorithms, system design, scalable backend architecture, generative AI and performance optimization">
+
+<img src="art/wave.svg" width="100%" alt="">
+
+## Let’s build together
+
+Working on developer tools, education software or backend systems? [Email me](mailto:tejasgchaudhari@gmail.com) to talk about a project or engineering role.
 
 <p align="center">
-  <a href="https://github.com/myaccounton">
-    <img src="https://komarev.com/ghpvc/?username=myaccounton&label=Profile%20Views&color=7C83FD&style=flat" />
-  </a>
+  <a href="https://myaccounton.github.io/Portfolio/"><img src="art/portfolio.svg" width="120" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/tejas-chaudhari-09630b349/"><img src="art/linkedin.svg" width="120" alt="LinkedIn"></a>
+  <a href="mailto:tejasgchaudhari@gmail.com"><img src="art/email.svg" width="120" alt="Email Tejas"></a>
+  <a href="https://github.com/myaccounton"><img src="art/github.svg" width="120" alt="GitHub"></a>
 </p>
 
-<p align="center">
-  <a href="https://linkedin.com/in/tejas-chaudhari-09630b349">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:tejasgchaudhari@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
-  </a>
-  <a href="https://github.com/myaccounton">
-    <img src="https://img.shields.io/badge/GitHub-myaccounton-black?style=for-the-badge&logo=github" />
-  </a>
-</p>
-
----
-
-## 👋 About Me
-
-I'm **Tejas Chaudhari**, a final-year **Computer Engineering student at Pune Institute of Computer Technology (PICT)** and a **Full Stack Web Developer** passionate about building scalable, efficient, and user-focused web applications.
-
-💻 I have completed my **Full Stack Web Development Internship at Udaan Scholars**, where I contributed to building and enhancing a production-ready education platform.
-
-🚀 My experience includes developing **CMS modules, admin dashboards, backend services, REST APIs, authentication systems, database integrations, and responsive user interfaces**.
-
-🛠️ **Tech Stack:** React.js, TypeScript, JavaScript, Node.js, Express.js, MongoDB, Tailwind CSS, Git & GitHub.
-
-🧠 I'm continuously strengthening my knowledge of **Data Structures & Algorithms, System Design, Next.js, and Cloud Technologies**.
-
-🎯 I enjoy solving real-world problems, writing clean and maintainable code, exploring new technologies, and building impactful software solutions.
-
-
----
-
-# 🛠️ Tech Stack
-
-### 💻 Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,java,html,css" />
-</p>
-
-### 🎨 Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap" />
-</p>
-
-### ⚙️ Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-### 🗄️ Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-</p>
-
-### 🔧 Tools & Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,docker,vscode" />
-</p>
-
-**Other Technologies**
-
-- 🔐 JWT Authentication
-- 🌐 REST APIs
-- ☁️ Cloudinary
-- 📧 Resend
-- 🧩 Joi Validation
-
----
-
-# 💼 Professional Experience
-
-## 🚀 Full Stack Web Developer Intern
-
-### Udaan Scholars
-
-Contributing to the development and maintenance of a **production-ready education platform**.
-
-### Key Contributions
-
-- 🌐 Developed and maintained the main website
-- 🏫 Built and enhanced **College CMS**
-- 📊 Developed **Lead Management Dashboard**
-- 🎓 Worked on **Admissions Management**
-- 💬 Developed **Counselling Management**
-- 📝 Built **Blog & FAQ Management**
-- 🤝 Worked on **Partners CMS**
-- 🔐 Developed secure backend APIs
-- 📱 Built responsive and user-friendly interfaces
-- 🗄️ Worked with database-driven applications and backend services
-
----
-
-# 🚀 Featured Projects
-
-## 🎬 Vidly — Movie Rental Management System
-
-A full-stack movie rental platform designed to provide users with a complete movie browsing and rental experience.
-
-### ✨ Features
-
-- 🔐 JWT Authentication & Authorization
-- 👥 Role-Based Access Control
-- 🎬 Movie Rental Lifecycle Management
-- 🌐 RESTful Backend APIs
-- 🔎 Search, Sorting & Filtering
-- ❤️ Watchlist Functionality
-- 📱 Responsive Dark-Themed UI
-- 🛡️ Backend Validation & Secure API Handling
-- 💳 Membership & Rental Management
-
-### 🧰 Tech Used
-
-`React.js` `Node.js` `Express.js` `MongoDB` `JWT` `Joi`
-
----
-
-## 🌬️ AirSense AI
-
-An AI-focused project developed as part of a team-based hackathon project.
-
-### ✨ Highlights
-
-- 🤖 AI-powered analysis
-- 📊 Data-driven insights
-- 🌐 Interactive web interface
-- ⚡ Full-stack architecture
-- 👥 Collaborative team development
-
-### 🧰 Tech Used
-
-`React.js` `Node.js` `MongoDB` `AI`
-
----
-
-# 🌱 Currently Learning
-
-```text
-🧠 Data Structures & Algorithms
-⚡ TypeScript
-🏗️ System Design
-☁️ AWS & Cloud Fundamentals
+<p align="center"><img src="https://komarev.com/ghpvc/?username=myaccounton&amp;label=Profile%20Views&amp;color=7C83FD&amp;style=flat" alt="Profile views"></p>

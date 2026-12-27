@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="46" viewBox="0 0 960 46">
+<defs>
+<linearGradient id="ink"><stop stop-color="#54efff"/><stop offset="1" stop-color="#8362ff"/></linearGradient>
+<radialGradient id="sky" cx="82%" cy="44%" r="70%"><stop stop-color="#212955"/><stop offset="1" stop-color="#080e20"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#99bcff" opacity=".11"/></pattern>
+</defs>
+<style>text{font-family:Arial,sans-serif;fill:#f4f7ff} .mono{font-family:monospace;fill:#54efff} .float{animation:fly 7s ease-in-out infinite alternate} .pulse{animation:pulse 2s ease-in-out infinite alternate}@keyframes fly{to{transform:translateY(-14px)}}@keyframes pulse{to{opacity:.35}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="960" height="46" rx="22" fill="url(#sky)"/><rect width="960" height="46" rx="22" fill="url(#grid)"/>
+<g class="pulse"><path d="M0 23 Q240 -20 480 23 T960 23" stroke="url(#ink)" fill="none"/><path d="M0 23 Q240 -13 480 23 T960 23" stroke="url(#ink)" fill="none"/><path d="M0 23 Q240 -6 480 23 T960 23" stroke="url(#ink)" fill="none"/><path d="M0 23 Q240 1 480 23 T960 23" stroke="url(#ink)" fill="none"/><path d="M0 23 Q240 8 480 23 T960 23" stroke="url(#ink)" fill="none"/><path d="M0 23 Q240 15 480 23 T960 23" stroke="url(#ink)" fill="none"/><path d="M0 23 Q240 22 480 23 T960 23" stroke="url(#ink)" fill="none"/><path d="M0 23 Q240 29 480 23 T960 23" stroke="url(#ink)" fill="none"/></g>
+</svg>

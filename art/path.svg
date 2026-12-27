@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="335" viewBox="0 0 960 335">
+<defs>
+<linearGradient id="ink"><stop stop-color="#54efff"/><stop offset="1" stop-color="#8362ff"/></linearGradient>
+<radialGradient id="sky" cx="82%" cy="44%" r="70%"><stop stop-color="#212955"/><stop offset="1" stop-color="#080e20"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#99bcff" opacity=".11"/></pattern>
+</defs>
+<style>text{font-family:Arial,sans-serif;fill:#f4f7ff} .mono{font-family:monospace;fill:#54efff} .float{animation:fly 7s ease-in-out infinite alternate} .pulse{animation:pulse 2s ease-in-out infinite alternate}@keyframes fly{to{transform:translateY(-14px)}}@keyframes pulse{to{opacity:.35}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="960" height="335" rx="22" fill="url(#sky)"/><rect width="960" height="335" rx="22" fill="url(#grid)"/>
+<path d="M52 49V286" stroke="#897aff" stroke-width="3"/><circle cx="52" cy="49" r="10" fill="#71edff"/><text x="90" y="59" font-size="31">Advanced data structures &amp; algorithms</text><circle cx="52" cy="108" r="10" fill="#71edff"/><text x="90" y="118" font-size="31">System design</text><circle cx="52" cy="167" r="10" fill="#71edff"/><text x="90" y="177" font-size="31">Scalable backend architecture</text><circle cx="52" cy="226" r="10" fill="#71edff"/><text x="90" y="236" font-size="31">Generative AI</text><circle cx="52" cy="285" r="10" fill="#71edff"/><text x="90" y="295" font-size="31">Performance optimization</text>
+</svg>

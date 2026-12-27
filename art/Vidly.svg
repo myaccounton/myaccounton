@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="166" viewBox="0 0 960 166">
+<defs>
+<linearGradient id="ink"><stop stop-color="#55edff"/><stop offset="1" stop-color="#8362ff"/></linearGradient>
+<radialGradient id="sky" cx="82%" cy="44%" r="70%"><stop stop-color="#212955"/><stop offset="1" stop-color="#080e20"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#99bcff" opacity=".11"/></pattern>
+</defs>
+<style>text{font-family:Arial,sans-serif;fill:#f4f7ff} .mono{font-family:monospace;fill:#55edff} .float{animation:fly 7s ease-in-out infinite alternate} .pulse{animation:pulse 2s ease-in-out infinite alternate}@keyframes fly{to{transform:translateY(-14px)}}@keyframes pulse{to{opacity:.35}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="960" height="166" rx="22" fill="url(#sky)"/><rect width="960" height="166" rx="22" fill="url(#grid)"/>
+<text x="35" y="47" class="mono" font-size="21">01  /  MOVIE RENTALS</text>
+<text x="32" y="121" font-size="60" font-weight="bold">Vidly</text>
+<g transform="translate(769 83)" fill="none" stroke="#55edff"><g class="pulse"><circle r="81" opacity=".35"/><circle r="105" opacity=".35"/><circle r="132" opacity=".35"/><circle r="162" opacity=".35"/></g><path d="M-60-44H60V44H-60Z M-34-44V44M34-44V44M-10-17L16 0-10 17Z M-60 0H-34M34 0H60" stroke-width="5" stroke-linejoin="round"/></g>
+</svg>

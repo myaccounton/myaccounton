@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380">
+<defs>
+<linearGradient id="ink"><stop stop-color="#54efff"/><stop offset="1" stop-color="#8362ff"/></linearGradient>
+<radialGradient id="sky" cx="82%" cy="44%" r="70%"><stop stop-color="#212955"/><stop offset="1" stop-color="#080e20"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#99bcff" opacity=".11"/></pattern>
+</defs>
+<style>text{font-family:Arial,sans-serif;fill:#f4f7ff} .mono{font-family:monospace;fill:#54efff} .float{animation:fly 7s ease-in-out infinite alternate} .pulse{animation:pulse 2s ease-in-out infinite alternate}@keyframes fly{to{transform:translateY(-14px)}}@keyframes pulse{to{opacity:.35}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="960" height="380" rx="22" fill="url(#sky)"/><rect width="960" height="380" rx="22" fill="url(#grid)"/>
+<style>
+@keyframes type{0%,24%,100%{width:0}9%,19%{width:425px}}
+@keyframes enter{from{opacity:0;transform:translateY(10px)}}
+@keyframes tint{to{stop-color:#bd9aff}}
+#ink stop:first-child{animation:tint 5s infinite alternate}
+.greeting{animation:enter .9s ease-out}
+</style>
+<g class="float"><circle cx="540" cy="24" r="2" fill="#b0faff" opacity=".6"/>
+<circle cx="637" cy="61" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="734" cy="172" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="831" cy="357" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="928" cy="276" r="2" fill="#b0faff" opacity=".6"/>
+<circle cx="615" cy="269" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="712" cy="336" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="809" cy="137" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="906" cy="352" r="2" fill="#b0faff" opacity=".6"/>
+<circle cx="593" cy="301" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="690" cy="324" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="787" cy="81" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="884" cy="252" r="2" fill="#b0faff" opacity=".6"/>
+<circle cx="571" cy="157" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="668" cy="136" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="765" cy="189" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="862" cy="316" r="2" fill="#b0faff" opacity=".6"/>
+<circle cx="549" cy="177" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="646" cy="112" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="743" cy="121" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="840" cy="204" r="2" fill="#b0faff" opacity=".6"/>
+<circle cx="937" cy="361" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="624" cy="252" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="721" cy="217" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="818" cy="256" r="2" fill="#b0faff" opacity=".6"/>
+<circle cx="915" cy="29" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="602" cy="216" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="699" cy="137" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="796" cy="132" r="2" fill="#b0faff" opacity=".6"/>
+<circle cx="893" cy="201" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="580" cy="344" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="677" cy="221" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="774" cy="172" r="2" fill="#b0faff" opacity=".6"/>
+<circle cx="871" cy="197" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="558" cy="296" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="655" cy="129" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="752" cy="36" r="2" fill="#b0faff" opacity=".6"/>
+<circle cx="849" cy="357" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="946" cy="72" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="633" cy="201" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="730" cy="64" r="2" fill="#b0faff" opacity=".6"/>
+<circle cx="827" cy="341" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="924" cy="352" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="611" cy="97" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="708" cy="256" r="2" fill="#b0faff" opacity=".6"/>
+<circle cx="805" cy="149" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="902" cy="116" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="589" cy="157" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="686" cy="272" r="2" fill="#b0faff" opacity=".6"/>
+<circle cx="783" cy="121" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="880" cy="44" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="567" cy="41" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="664" cy="112" r="2" fill="#b0faff" opacity=".6"/>
+<circle cx="761" cy="257" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="858" cy="136" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="545" cy="89" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="642" cy="116" r="2" fill="#b0faff" opacity=".6"/>
+<circle cx="739" cy="217" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="836" cy="52" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="933" cy="301" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="620" cy="284" r="2" fill="#b0faff" opacity=".6"/>
+<circle cx="717" cy="341" r="1" fill="#b0faff" opacity=".6"/>
+<circle cx="814" cy="132" r="1" fill="#b0faff" opacity=".6"/></g>
+<g transform="translate(755 184) rotate(-26)"><g class="float" fill="none" stroke="url(#ink)">
+<ellipse rx="116" ry="37" transform="rotate(0)" opacity="0.98" stroke-width="1.6"/>
+<ellipse rx="116.85" ry="38.55" transform="rotate(3)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="117.7" ry="40.1" transform="rotate(6)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="118.55" ry="41.65" transform="rotate(9)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="119.4" ry="43.2" transform="rotate(12)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="120.25" ry="44.75" transform="rotate(15)" opacity="0.98" stroke-width="1.6"/>
+<ellipse rx="121.1" ry="46.3" transform="rotate(18)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="121.95" ry="47.85" transform="rotate(21)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="122.8" ry="49.4" transform="rotate(24)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="123.65" ry="50.95" transform="rotate(27)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="124.5" ry="52.5" transform="rotate(30)" opacity="0.98" stroke-width="1.6"/>
+<ellipse rx="125.35" ry="54.05" transform="rotate(33)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="126.2" ry="55.6" transform="rotate(36)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="127.05" ry="57.150000000000006" transform="rotate(39)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="127.9" ry="58.7" transform="rotate(42)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="128.75" ry="60.25" transform="rotate(45)" opacity="0.98" stroke-width="1.6"/>
+<ellipse rx="129.6" ry="61.8" transform="rotate(48)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="130.45" ry="63.35" transform="rotate(51)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="131.3" ry="64.9" transform="rotate(54)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="132.15" ry="66.45" transform="rotate(57)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="133" ry="68" transform="rotate(60)" opacity="0.98" stroke-width="1.6"/>
+<ellipse rx="133.85" ry="69.55000000000001" transform="rotate(63)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="134.7" ry="71.1" transform="rotate(66)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="135.55" ry="72.65" transform="rotate(69)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="136.4" ry="74.2" transform="rotate(72)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="137.25" ry="75.75" transform="rotate(75)" opacity="0.98" stroke-width="1.6"/>
+<ellipse rx="138.1" ry="77.30000000000001" transform="rotate(78)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="138.95" ry="78.85" transform="rotate(81)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="139.8" ry="80.4" transform="rotate(84)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="140.65" ry="81.95" transform="rotate(87)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="141.5" ry="83.5" transform="rotate(90)" opacity="0.98" stroke-width="1.6"/>
+<ellipse rx="142.35" ry="85.05000000000001" transform="rotate(93)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="143.2" ry="86.6" transform="rotate(96)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="144.05" ry="88.15" transform="rotate(99)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="144.9" ry="89.7" transform="rotate(102)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="145.75" ry="91.25" transform="rotate(105)" opacity="0.98" stroke-width="1.6"/>
+<ellipse rx="146.6" ry="92.80000000000001" transform="rotate(108)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="147.45" ry="94.35" transform="rotate(111)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="148.3" ry="95.9" transform="rotate(114)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="149.15" ry="97.45" transform="rotate(117)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="150" ry="99" transform="rotate(120)" opacity="0.98" stroke-width="1.6"/>
+<ellipse rx="150.85" ry="100.55000000000001" transform="rotate(123)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="151.7" ry="102.10000000000001" transform="rotate(126)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="152.55" ry="103.65" transform="rotate(129)" opacity="0.55" stroke-width="1.6"/>
+<ellipse rx="153.4" ry="105.2" transform="rotate(132)" opacity="0.55" stroke-width="1.6"/>
+</g></g>
+<g class="greeting" font-size="65" font-weight="700" letter-spacing="-3"><text x="48" y="99">Hey, I'm</text><text x="48" y="173" style="fill:url(#ink)">Tejas Chaudhari.</text></g>
+<clipPath id="t0"><rect y="200" x="50" height="50" width="425" style="animation:type 16s steps(20) 0s infinite"/></clipPath><text clip-path="url(#t0)" x="51" y="235" class="mono" font-size="32">Full Stack Developer</text>
+<clipPath id="t1"><rect y="200" x="50" height="50" width="0" style="animation:type 16s steps(17) 4s infinite"/></clipPath><text clip-path="url(#t1)" x="51" y="235" class="mono" font-size="32">Software Engineer</text>
+<clipPath id="t2"><rect y="200" x="50" height="50" width="0" style="animation:type 16s steps(18) 8s infinite"/></clipPath><text clip-path="url(#t2)" x="51" y="235" class="mono" font-size="32">Backend Enthusiast</text>
+<clipPath id="t3"><rect y="200" x="50" height="50" width="0" style="animation:type 16s steps(14) 12s infinite"/></clipPath><text clip-path="url(#t3)" x="51" y="235" class="mono" font-size="32">Problem Solver</text>
+<text x="51" y="294" font-size="24">I build web apps from database to interface.</text>
+<path d="M54 330l10 10 10-10" stroke="#5deaff" stroke-width="3" fill="none" class="pulse"/>
+</svg>
