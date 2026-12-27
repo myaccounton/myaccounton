@@ -1,47 +1,159 @@
-<h1 align="center"><img src="./orbit.svg" width="100%" alt="Tejas Chaudhari — Full Stack Developer"></h1>
+<!-- ======================= HEADER ======================= -->
+
+<h1 align="center">🚀 Tejas Chaudhari</h1>
 
 <p align="center">
-  <a href="https://myaccounton.github.io/Portfolio/"><b>Explore my portfolio ↗</b></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/tejas-chaudhari-09630b349/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="mailto:tejasgchaudhari@gmail.com">Email me</a> &nbsp; · &nbsp;
-  <a href="https://myaccounton.github.io/Portfolio/resume.pdf">Resume</a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=7C83FD&center=true&vCenter=true&width=750&lines=Full+Stack+Web+Developer;Computer+Engineering+Student;React+%7C+Node.js+%7C+JavaScript;Building+Scalable+Web+Applications;Always+Learning+%26+Building" />
 </p>
 
-I’m **Tejas**, a Computer Engineering student at **Pune Institute of Computer Technology (PICT)**. I build full-stack web apps with React, TypeScript, Node.js and MongoDB. My work in education spans both sides of the desk, from admissions tools for counsellors to exam practice for students.
+<p align="center">
+  <a href="https://github.com/myaccounton">
+    <img src="https://komarev.com/ghpvc/?username=myaccounton&label=Profile%20Views&color=7C83FD&style=flat" />
+  </a>
+</p>
 
-**Open to software engineering and full-stack opportunities.**
+<p align="center">
+  <a href="https://linkedin.com/in/tejas-chaudhari-09630b349">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:tejasgchaudhari@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+  </a>
+  <a href="https://github.com/myaccounton">
+    <img src="https://img.shields.io/badge/GitHub-myaccounton-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
-## Featured project · ExamEdge
+---
 
-[**Try ExamEdge ↗**](https://examedge-tejas-prod.vercel.app/) &nbsp; · &nbsp; [View source](https://github.com/myaccounton/ExamEdge-Competitive-Exam-Test-Preparation-Platform)
+## 👋 About Me
 
-Students preparing for **JEE Main and MHT-CET** can filter mock tests by exam, practise under timed conditions and review their scores. Performance breakdowns help them decide which chapters to revisit.
+I'm **Tejas Chaudhari**, a final-year **Computer Engineering student at Pune Institute of Computer Technology (PICT)** and a **Full Stack Web Developer** passionate about building scalable, efficient, and user-focused web applications.
 
-[![ExamEdge student dashboard in dark mode with JEE Main and MHT-CET mock tests, practice options and analytics](./examedge.png)](https://examedge-tejas-prod.vercel.app/)
+💻 I have completed my **Full Stack Web Development Internship at Udaan Scholars**, where I contributed to building and enhancing a production-ready education platform.
 
-I built the test timer, automated grading and performance analytics. JWT authentication and role-based permissions separate student access from exam and question management.
+🚀 My experience includes developing **CMS modules, admin dashboards, backend services, REST APIs, authentication systems, database integrations, and responsive user interfaces**.
 
-## More projects
+🛠️ **Tech Stack:** React.js, TypeScript, JavaScript, Node.js, Express.js, MongoDB, Tailwind CSS, Git & GitHub.
 
-| Project | What it does |
-| :--- | :--- |
-| [**Vidly**](https://github.com/myaccounton/Vidly-Project) · [Demo](https://vidly-frontend-vhim.onrender.com/) | Tracks movie rentals and customer records. Checking out or returning a movie automatically updates the number of available copies. |
-| [**AirSense-AI**](https://github.com/myaccounton/AirSense-AI) | A team project that uses Llama 3 through the Groq API to analyze air quality scenarios, identify possible pollution sources and suggest actions. |
-| [**Portfolio**](https://github.com/myaccounton/Portfolio) · [Visit](https://myaccounton.github.io/Portfolio/) | A React and TypeScript portfolio with a different world for each section, scroll transitions and reduced-motion support. |
+🧠 I'm continuously strengthening my knowledge of **Data Structures & Algorithms, System Design, Next.js, and Cloud Technologies**.
 
-## Experience
+🎯 I enjoy solving real-world problems, writing clean and maintainable code, exploring new technologies, and building impactful software solutions.
 
-**Full Stack Web Developer Intern · Udaan Scholars**
 
-During my internship, I built a lead management dashboard and worked on admissions and counselling tools. I also developed backend APIs and content management features for college listings, blogs and FAQs.
+---
 
-## Toolkit
+# 🛠️ Tech Stack
 
-| Area | Technologies |
-| :--- | :--- |
-| Frontend | React · TypeScript · JavaScript · Tailwind CSS · Vite |
-| Backend | Node.js · Express · REST APIs · JWT · Joi |
-| Data & services | MongoDB · MySQL · Cloudinary · Resend |
-| Tools | Git · GitHub · Docker · Postman |
+### 💻 Languages
 
-**Currently exploring** · Data structures and algorithms, system design, Next.js and cloud technologies.
+<p>
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,java,html,css" />
+</p>
+
+### 🎨 Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap" />
+</p>
+
+### ⚙️ Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+### 🗄️ Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
+
+### 🔧 Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,docker,vscode" />
+</p>
+
+**Other Technologies**
+
+- 🔐 JWT Authentication
+- 🌐 REST APIs
+- ☁️ Cloudinary
+- 📧 Resend
+- 🧩 Joi Validation
+
+---
+
+# 💼 Professional Experience
+
+## 🚀 Full Stack Web Developer Intern
+
+### Udaan Scholars
+
+Contributing to the development and maintenance of a **production-ready education platform**.
+
+### Key Contributions
+
+- 🌐 Developed and maintained the main website
+- 🏫 Built and enhanced **College CMS**
+- 📊 Developed **Lead Management Dashboard**
+- 🎓 Worked on **Admissions Management**
+- 💬 Developed **Counselling Management**
+- 📝 Built **Blog & FAQ Management**
+- 🤝 Worked on **Partners CMS**
+- 🔐 Developed secure backend APIs
+- 📱 Built responsive and user-friendly interfaces
+- 🗄️ Worked with database-driven applications and backend services
+
+---
+
+# 🚀 Featured Projects
+
+## 🎬 Vidly — Movie Rental Management System
+
+A full-stack movie rental platform designed to provide users with a complete movie browsing and rental experience.
+
+### ✨ Features
+
+- 🔐 JWT Authentication & Authorization
+- 👥 Role-Based Access Control
+- 🎬 Movie Rental Lifecycle Management
+- 🌐 RESTful Backend APIs
+- 🔎 Search, Sorting & Filtering
+- ❤️ Watchlist Functionality
+- 📱 Responsive Dark-Themed UI
+- 🛡️ Backend Validation & Secure API Handling
+- 💳 Membership & Rental Management
+
+### 🧰 Tech Used
+
+`React.js` `Node.js` `Express.js` `MongoDB` `JWT` `Joi`
+
+---
+
+## 🌬️ AirSense AI
+
+An AI-focused project developed as part of a team-based hackathon project.
+
+### ✨ Highlights
+
+- 🤖 AI-powered analysis
+- 📊 Data-driven insights
+- 🌐 Interactive web interface
+- ⚡ Full-stack architecture
+- 👥 Collaborative team development
+
+### 🧰 Tech Used
+
+`React.js` `Node.js` `MongoDB` `AI`
+
+---
+
+# 🌱 Currently Learning
+
+```text
+🧠 Data Structures & Algorithms
+⚡ TypeScript
+🏗️ System Design
+☁️ AWS & Cloud Fundamentals
